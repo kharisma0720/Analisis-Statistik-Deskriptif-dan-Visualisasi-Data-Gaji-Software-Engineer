@@ -1,0 +1,24 @@
+
+{
+  "name": "Analisis Data Gaji Software Engineer",
+  "short_name": "Salary Analysis",
+  "description": "Dashboard Analisis Data Gaji Software Engineer",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
